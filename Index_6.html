@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelPaws - Twoja podróż z pupilem</title>
+    <style>
+        /* Reset i podstawowe style */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #001f3f; /* granat */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header img {
+            width: 80px;
+            vertical-align: middle;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #FFA500; /* pomarańcz */
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background: url('https://images.unsplash.com/photo-1601758123927-1f8c9b14c51c?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 6px #000;
+        }
+
+        .hero p {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 4px #000;
+        }
+
+        .clients {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #FFD580; /* jasny pomarańcz */
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #001f3f; /* granat */
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .calculator, .contact {
+            background-color: #fff;
+            padding: 30px;
+            max-width: 600px;
+            margin: 30px auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .calculator h2, .contact h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #001f3f; /* granat */
+        }
+
+        .calculator form, .contact form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .calculator input, .calculator select, .contact input, .contact textarea {
+            padding: 10px;
+            font-size: 1em;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .calculator button, .contact button {
+            padding: 12px;
+            font-size: 1.1em;
+            border: none;
+            background-color: #FFA500; /* pomarańcz */
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .calculator button:hover, .contact button:hover {
+            background-color: #e69500;
+        }
+
+        footer {
+            background-color: #001f3f; /* granat */
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- Logo: kot i pies z globusem -->
+        <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="TravelPaws Logo">
+        <h1>TravelPaws</h1>
+        <nav>
+            <a href="#offer">Oferta</a>
+            <a href="#gallery">Galeria</a>
+            <a href="#about">O nas</a>
+            <a href="#contact">Kontakt</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Twoja podróż. Twój pupil. Wszystko w jednym miejscu.</h1>
+        <p>Przygody, które pokochasz razem z pupilem!</p>
+    </section>
+
+    <section class="clients">
+        ZAUFAŁO NAM JUŻ 1500 KLIENTÓW
+    </section>
+
+    <section id="offer" class="calculator">
+        <h2>Kalkulator oferty</h2>
+        <form>
+            <label for="destination">Cel podróży:</label>
+            <input type="text" id="destination" placeholder="np. Zakopane">
+
+            <label for="start">Data rozpoczęcia:</label>
+            <input type="date" id="start">
+
+            <label for="end">Data zakończenia:</label>
+            <input type="date" id="end">
+
+            <label for="people">Liczba osób:</label>
+            <input type="number" id="people" min="1" value="1">
+
+            <label for="pets">Liczba pupili:</label>
+            <input type="number" id="pets" min="0" value="0">
+
+            <button type="submit">Oblicz ofertę</button>
+        </form>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=800&q=80" alt="Pies w podróży">
+        <img src="https://images.unsplash.com/photo-1560807707-8cc77767d783?auto=format&fit=crop&w=800&q=80" alt="Kot w podróży">
+        <img src="https://images.unsplash.com/photo-1507149833265-60c372daea22?auto=format&fit=crop&w=800&q=80" alt="Rodzina na wakacjach">
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=800&q=80" alt="Pies w górach">
+    </section>
+
+    <section id="about" style="padding: 50px 20px; text-align:center;">
+        <h2>O nas</h2>
+        <p>TravelPaws to firma, która organizuje niezapomniane podróże dla Ciebie i Twojego pupila. Oferujemy pełne wsparcie przy planowaniu wakacji, zakwaterowania przyjaznego zwierzętom i bezpiecznych atrakcji dla całej rodziny.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Kontakt</h2>
+        <form>
+            <label for="name">Imię i nazwisko:</label>
+            <input type="text" id="name" placeholder="Twoje imię i nazwisko" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Twój email" required>
+
+            <label for="message">Wiadomość:</label>
+            <textarea id="message" rows="5" placeholder="Twoja wiadomość" required></textarea>
+
+            <button type="submit">Wyślij wiadomość</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2026 TravelPaws. Wszystkie prawa zastrzeżone.
+    </footer>
+
+</body>
+</html>
